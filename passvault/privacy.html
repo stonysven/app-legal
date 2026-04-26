@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PassVault Privacy Policy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #18202b;
+      background: #ffffff;
+      line-height: 1.72;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    h1, h2 {
+      color: #111827;
+      line-height: 1.25;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+    }
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 22px;
+    }
+    p, li {
+      font-size: 16px;
+    }
+    .meta {
+      margin-bottom: 28px;
+      color: #5b6573;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 22px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid #d8dee7;
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f4f7fa;
+      color: #111827;
+    }
+    a {
+      color: #0f5f8f;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>PassVault Privacy Policy</h1>
+    <p class="meta">Effective date: April 26, 2026</p>
+
+    <p>PassVault respects your privacy. This Privacy Policy explains how the PassVault Android application ("PassVault", "the App", "we", "us", or "our") accesses, processes, stores, uses, shares, and protects user data. PassVault is designed as a local-first password vault: it does not request network permission, does not provide a cloud sync account, does not integrate advertising SDKs, and does not integrate analytics or crash reporting SDKs. Core vault data is stored on your device by default.</p>
+
+    <h2>1. Developer and Contact</h2>
+    <p>This Privacy Policy applies to the app named PassVault on Google Play. Privacy questions may be submitted through the developer contact information listed on the Google Play store page. To help us respond, include the app name, your device model, Android version, and a description of your question.</p>
+
+    <h2>2. Types of Data We Process</h2>
+    <p>PassVault processes data locally on your device when you enter, import, generate, copy, back up, restore, or save it through autofill. Except for platform services such as Google Play Billing, the App itself does not upload your vault data to developer servers.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data type</th>
+          <th>Purpose</th>
+          <th>Storage and sharing</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Vault entries, such as item names, usernames, passwords, URLs, app package names, notes, categories, and icon identifiers</td>
+          <td>To save, search, display, copy, autofill, and back up your password records</td>
+          <td>Encrypted and stored locally on your device; not uploaded by the App to developer servers</td>
+        </tr>
+        <tr>
+          <td>Master password verification data and database key material</td>
+          <td>To unlock your local vault and protect the local database</td>
+          <td>Stored locally using SQLCipher, Android Keystore, encrypted preferences, and related cryptographic mechanisms; we cannot know your master password</td>
+        </tr>
+        <tr>
+          <td>Biometric unlock setting and system authentication result</td>
+          <td>To unlock the App using Android biometric authentication after you enable it</td>
+          <td>The App does not receive or store raw fingerprint, face, or other biometric templates; biometric data is managed by Android</td>
+        </tr>
+        <tr>
+          <td>Autofill-related form structure, field hints, website domains, app package names, and username or password fields selected for saving</td>
+          <td>To identify login forms, match vault entries, fill credentials, generate passwords, or save new credentials after your confirmation</td>
+          <td>Processed locally on your device; written to your local vault only when you confirm saving</td>
+        </tr>
+        <tr>
+          <td>Password generator settings and generation history</td>
+          <td>To generate random passwords and let you view or reuse local generation history</td>
+          <td>Stored locally on your device; not uploaded by the App to developer servers</td>
+        </tr>
+        <tr>
+          <td>Subscription status, product identifiers, purchase time, purchase token, and related information returned by Google Play Billing</td>
+          <td>To verify and display Pro entitlement, restore purchases, and manage subscription state</td>
+          <td>Google Play processes payments; the App stores necessary subscription state locally. Google's policies apply to payment and account data handled by Google</td>
+        </tr>
+        <tr>
+          <td>App settings, such as theme, auto-lock, biometric unlock toggle, autofill toggle, and backup preferences</td>
+          <td>To remember your local preferences and provide App features</td>
+          <td>Stored locally on your device</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Data We Do Not Collect or Share</h2>
+    <p>In the current version, the App does not request Android's INTERNET permission. The App does not send your vault contents, master password, generated passwords, autofill fields, usage analytics, crash logs, advertising identifiers, contacts, SMS, call logs, precise location, camera data, microphone data, or installed-app inventory to developer servers.</p>
+    <p>The App does not sell personal or sensitive user data, does not use your vault data for advertising, does not use your vault data to train models, and does not share your personal data with data brokers.</p>
+
+    <h2>4. Permissions</h2>
+    <ul>
+      <li><strong>Autofill service permission:</strong> Used to read login form structures and provide fill or save features after you enable PassVault as an Android autofill service.</li>
+      <li><strong>Biometric permission:</strong> Used to call Android system biometric authentication after you enable biometric unlock. PassVault does not receive raw fingerprint or face data.</li>
+      <li><strong>No network permission:</strong> The current version does not declare the INTERNET permission, so the App itself cannot use standard Android network APIs to send data to developer servers.</li>
+    </ul>
+
+    <h2>5. Prominent Autofill Disclosure</h2>
+    <p>When you enable autofill, PassVault accesses login form structure, field hints, website domains, or app package names while you interact with login forms. This enables PassVault to find matching vault entries, fill usernames and passwords, generate passwords, or save new login credentials after your confirmation. This data is used to provide autofill and autosave features and is not uploaded by the App to developer servers.</p>
+
+    <h2>6. Data Security</h2>
+    <p>PassVault stores vault data in a local encrypted database and uses Android Keystore, encrypted preferences, and related cryptographic mechanisms to protect key material. Backup files are created only when you export them and are encrypted with the backup password you choose. Screens that contain sensitive information use screenshot protection and background masking where practical to reduce exposure through screenshots or system previews.</p>
+    <p>No security measure is absolute. Your overall security depends on your device security, operating system version, device unlock method, master password strength, backup handling, and third-party app environment.</p>
+
+    <h2>7. Data Retention and Deletion</h2>
+    <p>Vault data, settings, and generation history remain on your device until you delete them in the App, overwrite them through import, uninstall the App, clear App data, or the operating system removes them. PassVault currently does not provide a developer-hosted cloud account, so there is no remote cloud vault account for us to delete.</p>
+    <p>To delete local data, you can delete entries in the App, clear PassVault app data through Android system settings, or uninstall the App. Before deleting data, confirm whether you need an encrypted backup. After deletion, we cannot recover your local vault.</p>
+
+    <h2>8. Backups, Imports, and User-Initiated Sharing</h2>
+    <p>When you export a backup, the backup file is created on your device and you choose where to store or share it. If you upload the file to cloud storage, send it to someone, store it externally, or import it into another environment, that handling may be governed by the third-party service or system location you choose. Please protect both backup files and backup passwords carefully.</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>PassVault is intended for general users who need to manage their own credentials. It is not designed specifically for children. We do not knowingly collect children's personal information. If a parent or guardian believes a child has provided personal information through the App, please contact us through the developer contact information listed on the Google Play store page.</p>
+
+    <h2>10. Third-Party Services</h2>
+    <p>The App may use Google Play Billing for subscriptions or purchases. Payment, taxes, refunds, account information, and payment details are processed by Google Play and are subject to Google's terms and privacy policies. PassVault does not directly receive your full card number, payment account credentials, or payment credentials.</p>
+
+    <h2>11. International Users</h2>
+    <p>Because core App data is stored locally on your device by default, we generally do not transfer your vault data across borders. If you use Google Play, device backup, cloud storage, or other third-party services, related data processing and international transfers may be determined by those services.</p>
+
+    <h2>12. Updates to This Policy</h2>
+    <p>We may update this Privacy Policy due to product changes, security requirements, legal requirements, or Google Play policy changes. Updated policies will be posted on this page and identified by the effective date above. If a material change affects your core privacy rights, we will make reasonable efforts to provide notice through the App, the store listing, or another appropriate channel.</p>
+
+    <h2>13. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy, data handling, or local data deletion, please contact us through the developer contact information listed on the Google Play store page.</p>
+
+    <p><a href="./index.html">Back to Legal Home</a></p>
+  </main>
+</body>
+</html>
