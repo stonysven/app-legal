@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PassVault Terms of Service</title>
+  <meta name="description" content="Terms of Service for the PassVault Android password manager.">
   <style>
     body {
       margin: 0;
@@ -17,7 +18,7 @@
       margin: 0 auto;
       padding: 48px 24px 72px;
     }
-    h1, h2 {
+    h1, h2, h3 {
       color: #111827;
       line-height: 1.25;
     }
@@ -29,6 +30,10 @@
       margin: 34px 0 10px;
       font-size: 22px;
     }
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 17px;
+    }
     p, li {
       font-size: 16px;
     }
@@ -39,56 +44,140 @@
     a {
       color: #0f5f8f;
     }
+    .toc {
+      background: #f4f7fa;
+      border: 1px solid #d8dee7;
+      border-radius: 8px;
+      padding: 14px 20px;
+      margin: 24px 0 32px;
+    }
+    .toc ol {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    .toc li {
+      font-size: 15px;
+      margin: 2px 0;
+    }
+    .notice {
+      background: #fff8e6;
+      border: 1px solid #f0d99a;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>PassVault Terms of Service</h1>
-    <p class="meta">Effective date: April 26, 2026</p>
+    <p class="meta">Effective date: April 27, 2026 &middot; Last updated: April 27, 2026</p>
 
-    <p>Welcome to PassVault. These Terms of Service ("Terms") apply to your download, installation, access to, or use of the PassVault Android application ("PassVault", "the App", "we", "us", or "our"). By using the App, you acknowledge that you have read, understood, and agree to these Terms. If you do not agree, please stop using the App.</p>
+    <p>Welcome to PassVault. These Terms of Service ("Terms") form a binding agreement between you and the developer of PassVault ("PassVault", "the App", "we", "us", or "our") and govern your download, installation, access to, or use of the PassVault Android application. By installing, accessing, or using the App, you acknowledge that you have read, understood, and agree to be bound by these Terms and by our <a href="./privacy.html">Privacy Policy</a>. If you do not agree, please stop using the App and uninstall it.</p>
 
-    <h2>1. Service Description</h2>
-    <p>PassVault is a local-first password vault for Android. It provides password entry management, password generation, encrypted local backup and restore, autofill, biometric unlock, and optional paid features. Core vault data is stored on your device by default. PassVault does not provide a cloud synchronization account service.</p>
+    <div class="toc" aria-label="Table of contents">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#service">Service Description</a></li>
+        <li><a href="#eligibility">Eligibility</a></li>
+        <li><a href="#license">License Grant</a></li>
+        <li><a href="#account">Local Vault and Master Password Responsibility</a></li>
+        <li><a href="#autofill">Autofill</a></li>
+        <li><a href="#subscriptions">Subscriptions, Payments, and Refunds</a></li>
+        <li><a href="#use">Acceptable Use</a></li>
+        <li><a href="#third">Third-Party Services and Platform Features</a></li>
+        <li><a href="#ip">Intellectual Property and Open Source</a></li>
+        <li><a href="#disclaimers">Disclaimers</a></li>
+        <li><a href="#liability">Limitation of Liability</a></li>
+        <li><a href="#indemnity">Indemnification</a></li>
+        <li><a href="#termination">Changes and Termination</a></li>
+        <li><a href="#updates">Updates to These Terms</a></li>
+        <li><a href="#law">Governing Law and Dispute Resolution</a></li>
+        <li><a href="#consumer">Consumer Rights and Mandatory Law</a></li>
+        <li><a href="#misc">Miscellaneous</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </div>
 
-    <h2>2. Local Vault and Master Password Responsibility</h2>
-    <p>You are responsible for creating, remembering, and protecting your master password. The master password protects your local vault. If you forget it and cannot unlock the App using an enabled biometric method, we cannot recover, decrypt, or reset your vault data. You may need to erase the App's local data and start over.</p>
-    <p>You are responsible for backing up important data and protecting backup files and backup passwords. Backup files are created, stored, moved, or shared only when you choose to export them. Data loss caused by a lost device, deleted App data, forgotten passwords, system failure, third-party services, or your own storage choices is your responsibility.</p>
+    <h2 id="service">1. Service Description</h2>
+    <p>PassVault is a local-first password vault for Android. It provides password entry management, password generation, encrypted local backup and restore, autofill, biometric unlock, and optional paid features. Core vault data is stored on your device by default. PassVault does not provide a developer-hosted cloud synchronization account service.</p>
 
-    <h2>3. Autofill</h2>
-    <p>If you enable PassVault as an Android autofill service, the App may access the structure of login forms, website domains, app package names, and username or password fields that you choose to fill or save. This access is used to match vault entries, fill credentials, generate passwords, or save new credentials after your confirmation. Autofill must be enabled by you through Android settings or the App and can be disabled at any time.</p>
+    <h2 id="eligibility">2. Eligibility</h2>
+    <p>You must be at least 13 years old (or the minimum age required by applicable law in your jurisdiction) to use PassVault. If you are a minor in your jurisdiction, you may use the App only with the involvement and consent of a parent or legal guardian. By using the App, you represent that you meet these requirements and that you have the legal capacity to accept these Terms.</p>
+
+    <h2 id="license">3. License Grant</h2>
+    <p>Subject to your compliance with these Terms, we grant you a personal, non-exclusive, non-transferable, non-sublicensable, revocable, limited license to install and use PassVault on a device that you own or control, solely for your personal, non-commercial use. All rights not expressly granted are reserved.</p>
+
+    <h2 id="account">4. Local Vault and Master Password Responsibility</h2>
+    <p>You are solely responsible for creating, remembering, and protecting your master password. The master password is the only key to your local vault. <strong>If you forget it and cannot unlock the App using an enabled biometric method, we cannot recover, decrypt, or reset your vault data.</strong> You may need to clear the App's local data and start over, which will permanently destroy your stored entries.</p>
+    <p>You are responsible for backing up important data and for protecting both backup files and backup passwords. Backup files are created, stored, moved, or shared only when you choose to export them. Data loss caused by a lost device, deleted App data, forgotten passwords, system failure, third-party services, or your own storage choices is your responsibility.</p>
+
+    <h2 id="autofill">5. Autofill</h2>
+    <p>If you enable PassVault as an Android autofill service, the App may access the structure of login forms, website domains, app package names, and the username/password fields you choose to fill or save. This access is used solely to match vault entries, fill credentials, generate passwords, or save new credentials after your confirmation. Autofill must be enabled by you through Android settings or the App and can be disabled at any time.</p>
     <p>You should confirm that the destination website or app is trustworthy before filling or saving credentials. PassVault attempts to match entries using domain or app information, but it cannot guarantee that every third-party page or app is authentic, secure, or unchanged.</p>
 
-    <h2>4. Subscriptions, Payments, and Refunds</h2>
-    <p>PassVault may offer Pro subscriptions or one-time purchases through Google Play Billing. Prices, trials, renewals, cancellation, payment, and refund rules are governed by the Google Play purchase flow and applicable Google Play policies.</p>
-    <p>Subscriptions may renew automatically unless cancelled through your Google Play account before the end of the current billing period. You can manage or cancel subscriptions through Google Play's subscription management tools. PassVault does not directly process your full card number, payment account credentials, or complete payment details.</p>
+    <h2 id="subscriptions">6. Subscriptions, Payments, and Refunds</h2>
+    <p>PassVault may offer Pro subscriptions and one-time purchases ("Pro") through Google Play Billing. The features included in Pro, available billing periods, prices in your local currency, and any introductory or promotional offers are shown in the App and on the Google Play purchase screen at the time of purchase.</p>
+    <h3>Auto-renewal</h3>
+    <p>Subscriptions renew automatically at the then-current price for the same billing period unless you cancel at least 24 hours before the end of the current period through your Google Play account. Cancelling stops future renewals; you continue to enjoy Pro features until the end of the current paid period.</p>
+    <h3>Cancellation</h3>
+    <p>You can manage or cancel subscriptions at any time at <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a> or in the Google Play app under <em>Payments &amp; subscriptions &rarr; Subscriptions</em>.</p>
+    <h3>Refunds</h3>
+    <p>Refunds for purchases made through Google Play are governed by Google Play's refund policies and applicable consumer-protection law. PassVault does not directly process your full card number, payment account credentials, or complete payment details. To request a refund, please use Google Play's refund flow first; if that is not available, contact us at <a href="mailto:ruiwanghello@gmail.com">ruiwanghello@gmail.com</a> and we will assist within the limits set by Google Play.</p>
+    <h3>Free trials and promotions</h3>
+    <p>If a free trial or promotional period is offered, it converts into a paid subscription at the standard price unless cancelled before the trial ends. Eligibility for promotional pricing is determined by Google Play.</p>
 
-    <h2>5. Acceptable Use</h2>
-    <p>You agree to use PassVault only for lawful, legitimate purposes and in accordance with these Terms. You must not use the App for illegal activity, infringement, fraud, security abuse, unauthorized access, or violation of others' rights. You must not interfere with, disrupt, reverse engineer, or attempt to compromise the App or related services except where applicable law expressly permits such activity.</p>
+    <h2 id="use">7. Acceptable Use</h2>
+    <p>You agree to use PassVault only for lawful, legitimate purposes and in accordance with these Terms. You must not (a) use the App for illegal activity, infringement, fraud, security abuse, unauthorized access, or violation of others' rights; (b) interfere with, disrupt, or attempt to compromise the App, related services, or other users; (c) reverse engineer, decompile, or disassemble the App except where applicable law expressly permits such activity and only to the extent so permitted; (d) remove or obscure any proprietary notices; or (e) use the App to store or distribute malware, illegally obtained credentials, or content that violates law.</p>
 
-    <h2>6. Third-Party Services and Platform Features</h2>
-    <p>The App depends on Android system features and may use third-party platform services such as Google Play Billing. Third-party services may be governed by their own terms and privacy policies. Availability of platform features, payment processing, permission prompts, store review decisions, and policy changes are not fully controlled by PassVault.</p>
+    <h2 id="third">8. Third-Party Services and Platform Features</h2>
+    <p>The App depends on Android system features and uses third-party platform services such as Google Play Billing. Third-party services are governed by their own terms and privacy policies. Availability of platform features, payment processing, permission prompts, store review decisions, and policy changes are not fully controlled by PassVault and may change without notice.</p>
 
-    <h2>7. Intellectual Property</h2>
-    <p>Except for data that you enter, import, generate, or store in your vault, all rights in the App and its interface, code, icons, text, design, and related materials belong to the developer or the applicable rights holders. You may not copy, distribute, sell, rent, sublicense, or commercially exploit any part of the App without authorization.</p>
+    <h2 id="ip">9. Intellectual Property and Open Source</h2>
+    <p>Except for data that you enter, import, generate, or store in your vault (which remains yours), all rights in the App and its interface, code, icons, text, design, trademarks, and related materials belong to the developer or the applicable rights holders and are protected by copyright, trademark, and other laws. You may not copy, distribute, sell, rent, sublicense, or commercially exploit any part of the App without prior written authorization.</p>
+    <p>The App incorporates open-source components (such as AndroidX, Jetpack Compose, Hilt, SQLCipher) under their respective licenses. Those licenses continue to govern the corresponding components and prevail over these Terms only to the extent of an express conflict.</p>
 
-    <h2>8. Disclaimers</h2>
-    <p>To the maximum extent permitted by law, the App is provided "as is" and "as available." We do not guarantee that the App will be error-free, uninterrupted, able to prevent every security risk, suitable for your specific purpose, or compatible with every device, Android version, third-party app, or website.</p>
+    <h2 id="disclaimers">10. Disclaimers</h2>
+    <p>To the maximum extent permitted by law, the App is provided "as is" and "as available", without warranties of any kind, whether express, implied, or statutory, including warranties of merchantability, fitness for a particular purpose, non-infringement, or quiet enjoyment. We do not warrant that the App will be error-free, uninterrupted, able to prevent every security risk, suitable for your specific purpose, or compatible with every device, Android version, third-party app, or website.</p>
     <p>Password security also depends on your device security, operating system updates, master password strength, backup handling, third-party website or app security, and your own usage habits. The App does not replace your security judgment.</p>
 
-    <h2>9. Limitation of Liability</h2>
-    <p>To the maximum extent permitted by law, we will not be liable for indirect, incidental, special, punitive, or consequential damages arising from use of or inability to use the App, including loss of data, credential exposure, business interruption, lost profits, or device problems. If applicable law does not allow a complete exclusion of liability, our liability is limited to the minimum extent permitted by law.</p>
+    <h2 id="liability">11. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, neither we nor our affiliates, contractors, or licensors will be liable for any indirect, incidental, special, punitive, exemplary, or consequential damages, or for loss of profits, revenue, data, credentials, goodwill, or business opportunity, arising out of or relating to your use of or inability to use the App, even if we have been advised of the possibility of such damages.</p>
+    <p>To the maximum extent permitted by law, our total aggregate liability for any claim arising out of or relating to these Terms or the App will not exceed the greater of (a) the amount you paid to us for the App in the 12 months preceding the event giving rise to the claim, or (b) USD 10. Some jurisdictions do not allow the exclusion or limitation of certain damages; in those jurisdictions, the limitations above apply only to the extent permitted.</p>
 
-    <h2>10. Changes and Termination</h2>
-    <p>We may update, suspend, or discontinue parts of the App for product, security, compliance, or operational reasons. You may stop using the App and uninstall it at any time. Uninstalling the App or clearing App data may delete your local vault data, so please confirm that you have any necessary encrypted backup before doing so.</p>
+    <h2 id="indemnity">12. Indemnification</h2>
+    <p>To the extent permitted by law, you agree to defend, indemnify, and hold harmless the developer from and against any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising out of or in any way connected with (a) your violation of these Terms, (b) your misuse of the App, or (c) your violation of any law or third-party right.</p>
 
-    <h2>11. Updates to These Terms</h2>
-    <p>We may update these Terms from time to time. Updated Terms will be posted on this page and will be identified by the effective date above. If a material change affects your core rights or obligations, we will make reasonable efforts to provide notice through the App, the store listing, or another appropriate channel.</p>
+    <h2 id="termination">13. Changes and Termination</h2>
+    <p>We may update, suspend, or discontinue parts of the App for product, security, compliance, or operational reasons. You may stop using the App and uninstall it at any time. Uninstalling the App or clearing App data may permanently delete your local vault data, so please confirm that you have any necessary encrypted backup before doing so. Sections that by their nature should survive (including IP, Disclaimers, Limitation of Liability, Indemnification, Governing Law, and Miscellaneous) will survive termination.</p>
 
-    <h2>12. Contact</h2>
-    <p>If you have questions about these Terms or PassVault, please contact us through the developer contact information listed on the Google Play store page. To help us respond, include the app name, your device model, Android version, and a description of your question.</p>
+    <h2 id="updates">14. Updates to These Terms</h2>
+    <p>We may update these Terms from time to time. Updated Terms will be posted on this page and identified by the effective date above. If a material change affects your core rights or obligations, we will make reasonable efforts to provide notice through the App, the store listing, or another appropriate channel before the change takes effect. Your continued use of the App after the effective date constitutes acceptance of the updated Terms.</p>
 
-    <p><a href="./index.html">Back to Legal Home</a></p>
+    <h2 id="law">15. Governing Law and Dispute Resolution</h2>
+    <p>These Terms are governed by and construed in accordance with the laws of the People's Republic of China (excluding its conflict-of-laws principles), without prejudice to mandatory consumer-protection laws of your country of residence. Any dispute arising out of or in connection with these Terms or the App will first be attempted to be resolved through good-faith negotiation. If negotiation fails, the dispute will be submitted to a court of competent jurisdiction in the developer's place of habitual residence, unless mandatory law of your country of residence grants you the right to bring proceedings in your local courts, in which case those rights are preserved.</p>
+
+    <h2 id="consumer">16. Consumer Rights and Mandatory Law</h2>
+    <p>Nothing in these Terms limits or excludes any rights you may have as a consumer under mandatory law that cannot be lawfully limited or excluded. If you are a consumer in the European Economic Area, the United Kingdom, or another jurisdiction with non-waivable consumer protections, those protections apply notwithstanding anything to the contrary in these Terms.</p>
+    <p>EEA/UK consumers have the right to withdraw from a digital-content purchase within 14 days of purchase, except where you have expressly consented to the immediate provision of digital content and acknowledged that you thereby lose the right of withdrawal. By starting your subscription or download, you so consent and acknowledge.</p>
+
+    <h2 id="misc">17. Miscellaneous</h2>
+    <p><strong>Entire agreement.</strong> These Terms together with the Privacy Policy constitute the entire agreement between you and us regarding the App and supersede all prior agreements on the same subject.</p>
+    <p><strong>Severability.</strong> If any provision of these Terms is held unenforceable, that provision will be enforced to the maximum extent permitted, and the remaining provisions will remain in full force and effect.</p>
+    <p><strong>No waiver.</strong> Our failure to enforce a right or provision is not a waiver of that right or provision.</p>
+    <p><strong>Assignment.</strong> You may not assign or transfer these Terms without our prior written consent. We may assign these Terms in connection with a merger, acquisition, or sale of assets, or by operation of law.</p>
+    <p><strong>No agency.</strong> No agency, partnership, joint venture, or employment relationship is created between you and us by these Terms.</p>
+    <p><strong>Force majeure.</strong> We are not liable for any delay or failure to perform caused by events beyond our reasonable control.</p>
+
+    <h2 id="contact">18. Contact</h2>
+    <p>If you have questions about these Terms or PassVault, please contact:</p>
+    <ul>
+      <li>Email: <a href="mailto:ruiwanghello@gmail.com">ruiwanghello@gmail.com</a></li>
+    </ul>
+    <p>To help us respond, include the app name (PassVault), your device model, your Android version, and a description of your question.</p>
+
+    <p><a href="./index.html">Back to Legal Home</a> &middot; <a href="./privacy.html">Privacy Policy</a></p>
   </main>
 </body>
 </html>
